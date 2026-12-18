@@ -1,0 +1,11 @@
+{
+  "format": "openssl-aes-256-cbc-salt-pbkdf2-600000-base64-split",
+  "source": "realistic-fishing-rod-simulation.zip (original zip, encrypted as-is)",
+  "parts": 264,
+  "partPattern": "partNNN.txt",
+  "originalBytes": 5627098,
+  "originalSha256": "416fd1ad50e5fbc5729f69ea8a0eb1fbda04e9fcf60d47eccf2c6017aed2ab8c",
+  "encryptedBytes": 5627120,
+  "encryptedSha256": "51d52a13892b37c81decd9799a751ecd10eba746e2d0ee63a361edf346ecf40b",
+  "decrypt": "cat part*.txt | base64 -d > project.zip.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.zip.enc -out project.zip -pass pass:<PASSWORD>"
+}
